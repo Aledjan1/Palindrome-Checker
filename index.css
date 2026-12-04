@@ -1,0 +1,182 @@
+
+/* Общие настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Фон страницы */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5e8e6;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Основной контейнер */
+.container {
+    width: 100%;
+    max-width: 480px;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Заголовок */
+h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Подзаголовок */
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+/* Группа поля ввода */
+.input-group {
+    margin-bottom: 16px;
+}
+
+/* Название поля */
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Поле ввода */
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #526d60;
+}
+
+input::placeholder {
+    color: #999;
+}
+
+/* Ошибка валидации */
+input.error {
+    border-color: #c94c4c;
+}
+
+.error-message {
+    color: #c94c4c;
+    font-size: 13px;
+    margin-top: 6px;
+    min-height: 16px;
+}
+
+/* Общие настройки кнопок */
+button {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Кнопка Check Palindrome */
+.check-btn {
+    background-color: #526d60;
+    color: #ffffff;
+    border: none;
+}
+
+.check-btn:hover {
+    background-color: #40574c;
+}
+
+/* Контейнер результата */
+.result {
+    background-color: #f3f3f3;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    margin: 24px 0;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* Основное сообщение */
+#result-message {
+    font-size: 18px;
+    font-weight: 600;
+    color: #777;
+}
+
+/* Проверенный текст */
+#checked-text {
+    font-size: 15px;
+    color: #666;
+}
+
+/* Положительный результат */
+.result.success {
+    background-color: #e5f0e8;
+    border-color: #b9d8c0;
+}
+
+.result.success #result-message {
+    color: #39754b;
+}
+
+/* Отрицательный результат */
+.result.failure {
+    background-color: #f8e7e5;
+    border-color: #e5bfba;
+}
+
+.result.failure #result-message {
+    color: #b44d45;
+}
+
+/* Кнопка Reset */
+.reset-btn {
+    background-color: transparent;
+    color: #555;
+    border: 1px solid #ccc;
+}
+
+.reset-btn:hover {
+    background-color: #f2f2f2;
+}
+
+/* Адаптация под мобильные устройства */
+@media (max-width: 480px) {
+    .container {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

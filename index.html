@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palindrome Checker</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Palindrome Checker</h1>
+      <p class="subtitle">Check whether your text is a palindrome.</p>
+
+      <div class="input-group">
+        <label for="text-input">Enter your text</label>
+
+        <input
+          type="text"
+          id="text-input"
+          placeholder="Type your text here..."
+        />
+
+        <p id="error-message" class="error-message"></p>
+      </div>
+
+      <button id="check-btn" class="check-btn">Check Palindrome</button>
+
+      <div id="result" class="result">
+        <p id="result-message">Your result will appear here.</p>
+
+        <p id="checked-text"></p>
+      </div>
+
+      <button id="reset-btn" class="reset-btn">Reset</button>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
