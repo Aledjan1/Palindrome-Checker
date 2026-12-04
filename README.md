@@ -66,6 +66,10 @@ This project is part of my JavaScript Learning Journey — **Week 3, Day 20: Loo
 
 The main objective of this project was to understand how the `for...of` loop works and how to reverse a string without using the built-in `reverse()` method.
 
+## Live Demo
+
+ https://aledjan1.github.io/Palindrome-Checker/
+
 This project also reinforces previously learned JavaScript fundamentals through practical application.
 
 ## Author
